@@ -15,9 +15,6 @@ When I'm not doing that, I'm building stuff for myself — like a personal finan
 | [**Paisa Kidhar Gaya?!** (expense_tracker)](https://github.com/rishi-chauhan/expense_tracker) | self-hosted expense tracker for Indian credit card CSVs. local AI, no cloud, no signup. runs on a Raspberry Pi if you're that kind of person |
 | [**Bas Kar Bhai** (bas-kar-bhai)](https://github.com/rishi-chauhan/bas-kar-bhai) | screen time limit extension for Chrome and Firefox. go over, and a video blasts at full volume |
 | [**imghist**](https://github.com/rishi-chauhan/imghist) | image histograms and exposure statistics for Python (NumPy/Pillow), with a CLI. on PyPI as [image-array-and-histogram](https://pypi.org/project/image-array-and-histogram/) |
-| [**sudoku**](https://github.com/rishi-chauhan/sudoku) | a sudoku game in Python |
-| [**tic-tac-toe**](https://github.com/rishi-chauhan/tic-tac-toe) | the basic tic-tac-toe game |
-| [**python**](https://github.com/rishi-chauhan/python) | college Python assignments |
 
 ---
 
